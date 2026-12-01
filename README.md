@@ -4,15 +4,15 @@
 To design and develop a prototype application for Named Entity Recognition (NER) by leveraging a fine-tuned BART model and deploying the application using the Gradio framework for user interaction and evaluation.
 
 ### PROBLEM STATEMENT:
-
+To develop a Named Entity Recognition (NER) application using a pre-trained model to identify and extract entities such as persons, organizations, and locations from text, with an interactive Gradio interface for prediction and evaluation.
 ### DESIGN STEPS:
 
 #### STEP 1:
-
+Import the required libraries such as Gradio, Requests, and dotenv.Load Hugging Face API credentials using environment variables.
 #### STEP 2:
-
+Connect to the Hugging Face NER model using the Inference API.Process the input text and extract named entities.
 #### STEP 3:
-
+Create an interactive Gradio interface for user input.Display and evaluate the extracted entities as highlighted text.
 ### PROGRAM:
 ```
 import os
